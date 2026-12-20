@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - 💪 **I'm currently leveling up :**
   - 💻 **Programming :** Golang, Rust
   - ☁️ **Cloud :** AWS
-  - 🔄 **DevOps :** Docker, Kubernetes, CI/CD, Terraform, Linux
+  - 🔄 **DevOps :** Docker, CI/CD, Linux
   - 🔐 **Cyber Security :** Network Security, Ethical Hacking
   - 🤖 **AI :** Python for Data Science
 - 👶 **Fun fact : I'm human**
