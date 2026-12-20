@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 thama@Ezkiifz Windows64 ~/Documents (developer)
 $ git add .
 thama@Ezkiifz Windows64 ~/Documents (developer)
-$ git commit -m "I want to be a DevOps Engineer"
+$ git commit -m "I want to be a ......."
 [developer commit] 
 1000 file changed, 0 deletions(-)
 thama@Ezkiifz Windows64 ~/Documents (developer)
